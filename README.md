@@ -47,36 +47,7 @@ tests/test_tsp_search.py            7 unit tests
 results/                            CSV results, best route, tuning files, figures/
 report/                             technical report (.docx and .md)
 docs/                               requirement checklist, function explanations
-video/                              video outline / link to the recorded video
-```
 
-## Setup
-
-Requires Python 3.10 or newer.
-
-```bash
-git clone <your-repository-url>
-cd tsp-search-and-optimisation
-python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-```
-
-## Usage
-
-```bash
-python scripts/run_tsp.py                      # SA, best of 30 runs
-python scripts/run_tsp.py --algorithm EA --runs 10
-python scripts/run_tuning.py                   # optional: repeat the tuning
-python scripts/run_experiments.py              # optional: repeat the experiments
-jupyter notebook notebooks/TSP_Search_and_Optimisation.ipynb
-pytest                                         # run the unit tests
-flake8 src scripts tests                       # check PEP8 style
-```
-
-`run_tsp.py` reads the CSV file, prints the total distance of the shortest
-route (for example `Total distance of the shortest route: 559.8647`) and writes
-the city order to `results/best_route.txt`.
 
 ## Method summary
 
@@ -99,19 +70,3 @@ One dataset; parameters were tuned at 50 cities only and reused at smaller
 sizes; the chosen EA tournament size is at the edge of the tested values; best
 routes above 10 cities are best-known, not proven optimal; the t-test assumes
 roughly normal data.
-
-## Video
-
-[Link to the 10-minute video demonstration](ADD-LINK-HERE)
-
-## Data, licensing and use of generative AI
-
-Data: `data/cities.csv` was supplied by the module for this assessment.
-Software: NumPy, pandas, SciPy, Matplotlib, Jupyter, pytest and flake8
-  are open-source libraries used under their own licences.
-Generative AI:** [WRITE YOUR OWN TRUTHFUL STATEMENT HERE. Name each AI tool
-  you used (for example ChatGPT, Claude), what you used it for (for example
-  explaining concepts, debugging, code suggestions, grammar checking), and
-  state that you understand and can explain all submitted code and that the
-  ideas and conclusions are your own. The brief allows this use, provided it is
-  declared and the work shows your own understanding.]
