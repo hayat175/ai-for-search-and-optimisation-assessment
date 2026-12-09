@@ -1,0 +1,11 @@
+{
+  "SA": {
+    "temperature_scale": 0.1,
+    "cooling_rate": 0.99995
+  },
+  "EA": {
+    "population_size": 320,
+    "mutation_rate": 0.3,
+    "tournament_size": 7
+  }
+}

@@ -1,0 +1,54 @@
+Algorithm: SA (best of 30 runs, seed 202667)
+Total distance: 559.8647
+Route (starts and ends at the same city):
+ 0. City_33
+ 1. City_9
+ 2. City_24
+ 3. City_12
+ 4. City_43
+ 5. City_31
+ 6. City_10
+ 7. City_49
+ 8. City_20
+ 9. City_48
+10. City_47
+11. City_2
+12. City_44
+13. City_38
+14. City_5
+15. City_13
+16. City_23
+17. City_46
+18. City_34
+19. City_37
+20. City_4
+21. City_22
+22. City_6
+23. City_17
+24. City_35
+25. City_1
+26. City_28
+27. City_27
+28. City_18
+29. City_26
+30. City_41
+31. City_45
+32. City_32
+33. City_7
+34. City_36
+35. City_39
+36. City_15
+37. City_11
+38. City_16
+39. City_25
+40. City_40
+41. City_42
+42. City_19
+43. City_8
+44. City_3
+45. City_50
+46. City_29
+47. City_30
+48. City_21
+49. City_14
+50. City_33

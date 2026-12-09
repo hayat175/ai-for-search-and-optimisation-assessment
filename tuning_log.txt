@@ -1,0 +1,19 @@
+Tuning SA ...
+  best SA: {'temperature_scale': 0.1, 'cooling_rate': 0.99995} 573.7
+Tuning EA population_size
+  best population_size = 320
+Tuning EA mutation_rate
+  best mutation_rate = 0.3
+Tuning EA tournament_size
+  best tournament_size = 7
+{
+  "SA": {
+    "temperature_scale": 0.1,
+    "cooling_rate": 0.99995
+  },
+  "EA": {
+    "population_size": 320,
+    "mutation_rate": 0.3,
+    "tournament_size": 7
+  }
+}
